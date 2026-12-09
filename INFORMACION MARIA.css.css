@@ -1,0 +1,177 @@
+
+/* SECCION SOBRE NUESTRA GUIA TURISTICA */
+
+.about-section {
+    padding: 100px 7%;
+    background-color: #f8f8f5;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+/* IMAGEN */
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.about-badge {
+    position: absolute;
+    bottom: 25px;
+    right: -25px;
+    background: #ffffff;
+    padding: 22px 28px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    border-radius: 5px;
+}
+
+.about-badge span {
+    font-size: 28px;
+    font-weight: bold;
+    color: #168b73;
+}
+
+.about-badge p {
+    margin: 5px 0 0;
+    color: #555;
+    font-size: 13px;
+}
+
+/* CONTENIDO */
+
+.about-content {
+    padding: 10px 0;
+}
+
+.about-subtitle {
+    color: #168b73;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.about-content h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    color: #183b36;
+    margin-bottom: 25px;
+}
+
+.about-content h2 em {
+    color: #168b73;
+    font-family: Georgia, serif;
+}
+
+.about-description {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+/* BENEFICIOS */
+
+.about-features {
+    margin-top: 30px;
+}
+
+.about-feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #deded8;
+}
+
+.about-feature span {
+    font-size: 18px;
+    font-weight: bold;
+    color: #168b73;
+}
+
+.about-feature h3 {
+    font-size: 17px;
+    color: #183b36;
+    margin: 0 0 6px;
+}
+
+.about-feature p {
+    font-size: 13px;
+    color: #777;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* BOTON */
+
+.about-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 28px;
+    background-color: #168b73;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.about-button:hover {
+    background-color: #105f50;
+    transform: translateY(-3px);
+}
+
+/* DISEÑO RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .about-image img {
+        height: 400px;
+    }
+
+    .about-badge {
+        right: 10px;
+    }
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .about-section {
+        padding: 65px 6%;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .about-content h2 {
+        font-size: 29px;
+    }
+
+}
